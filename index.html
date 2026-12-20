@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>willow. — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+
+  <header class="navbar">
+    <a href="#home" class="brand">willow<span>.</span></a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content reveal">
+        <span class="eyebrow">Creative Coding • Web Experiments</span>
+        <h1>
+          Hi, I'm <span class="accent">willow.</span><br />
+          Crafting soft, dark &amp; interactive web experiences.
+        </h1>
+        <p class="hero-text">
+          I'm an aspiring developer learning Python and front-end development—turning
+          simple code into visual stories, animations, and meaningful pages.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore Work</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-header reveal">
+        <span class="section-tag">01 / About</span>
+        <h2>Building, breaking, and learning line by line.</h2>
+      </div>
+      <div class="about-card reveal">
+        <p>
+          Every project here started with curiosity—understanding how a loop works,
+          how CSS shapes mood, or how a single HTML file can go live on the internet.
+          I enjoy mixing clean logic with expressive design.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-header reveal">
+        <span class="section-tag">02 / Selected Work</span>
+        <h2>Projects I'm proud of.</h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="card-top">
+            <span class="project-year">2026</span>
+            <span class="project-pill">Web Animation</span>
+          </div>
+          <h3>Heart of Languages</h3>
+          <p>
+            An interactive web animation that sequentially arranges multilingual
+            love phrases into a glowing, pulsing heart shape.
+          </p>
+          <div class="tech-list">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <a
+            href="https://taweelalimohammed774-code.github.io/heart-language/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-link"
+          >
+            Live Demo →
+          </a>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="card-top">
+            <span class="project-year">2026</span>
+            <span class="project-pill">Interactive Page</span>
+          </div>
+          <h3>Happy Message</h3>
+          <p>
+            A sentimental, dark-themed digital card with staggered text reveals,
+            floating elements, replay animation, and one-click copy.
+          </p>
+          <div class="tech-list">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JS</span>
+          </div>
+          <a href="#contact" class="project-link muted-link">
+            Link coming soon
+          </a>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="card-top">
+            <span class="project-year">2026</span>
+            <span class="project-pill">Learning Lab</span>
+          </div>
+          <h3>Python Playground</h3>
+          <p>
+            Introductory Python scripts including a number guessing game and core
+            logic exercises studied step by step.
+          </p>
+          <div class="tech-list">
+            <span>Python</span>
+            <span>Logic</span>
+            <span>CLI</span>
+          </div>
+          <a
+            href="https://github.com/taweelalimohammed774-code"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-link"
+          >
+            View GitHub →
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-header reveal">
+        <span class="section-tag">03 / Toolkit</span>
+        <h2>What I'm working with.</h2>
+      </div>
+      <div class="skills-row reveal">
+        <span class="skill-chip">HTML5</span>
+        <span class="skill-chip">CSS3</span>
+        <span class="skill-chip">JavaScript</span>
+        <span class="skill-chip">Python (Basics)</span>
+        <span class="skill-chip">VS Code</span>
+        <span class="skill-chip">GitHub Pages</span>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="contact-card reveal">
+        <span class="section-tag">04 / Contact</span>
+        <h2>Let's connect.</h2>
+        <p>Want to collaborate, share feedback, or just say hi?</p>
+        <div class="contact-actions">
+          <a
+            href="https://github.com/taweelalimohammed774-code"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            GitHub Profile
+          </a>
+          <button type="button" id="copyHandleBtn" class="btn btn-secondary">
+            Copy GitHub Handle
+          </button>
+        </div>
+        <span id="copyStatus" class="copy-status"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 <span>willow.</span> — Built with curiosity and code.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
